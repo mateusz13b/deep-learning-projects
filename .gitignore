@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+data/raw/
+data/processed/
+results/
+
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz

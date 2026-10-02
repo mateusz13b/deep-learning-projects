@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hns-terrain-classification"
+version = "0.1.0"
+description = "Terrain classification from inertial sensor windows for HNS assignment 1"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "torch>=2.3",
+]
+
+[project.scripts]
+hns-prepare = "hns.scripts.prepare_data:main"
+hns-train = "hns.scripts.train:main"
+hns-evaluate = "hns.scripts.evaluate:main"
+hns-experiments = "hns.scripts.run_experiments:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

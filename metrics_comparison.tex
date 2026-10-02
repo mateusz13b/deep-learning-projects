@@ -1,0 +1,111 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{booktabs}
+
+\graphicspath{{results/plots/}}
+
+\title{Comparison of Terrain Classification Models}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{svm_medium_confusion_matrix.png}
+        \caption{SVM}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{mlp_medium_confusion_matrix.png}
+        \caption{MLP}
+    \end{subfigure}
+
+    \vspace{0.5cm}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{cnn_medium_confusion_matrix.png}
+        \caption{CNN}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{lstm_conv-lstm_confusion_matrix.png}
+        \caption{Conv-LSTM}
+    \end{subfigure}
+    \caption{Confusion matrices for the evaluated models.}
+    \label{fig:confusion-matrices}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{svm_medium_loss.png}
+        \caption{SVM}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{mlp_medium_loss.png}
+        \caption{MLP}
+    \end{subfigure}
+
+    \vspace{0.5cm}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{cnn_medium_loss.png}
+        \caption{CNN}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{lstm_conv-lstm_loss.png}
+        \caption{Conv-LSTM}
+    \end{subfigure}
+    \caption{Training and validation loss comparison.}
+    \label{fig:loss-curves}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{svm_medium_accuracy.png}
+        \caption{SVM}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{mlp_medium_accuracy.png}
+        \caption{MLP}
+    \end{subfigure}
+
+    \vspace{0.5cm}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{cnn_medium_accuracy.png}
+        \caption{CNN}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{lstm_conv-lstm_accuracy.png}
+        \caption{Conv-LSTM}
+    \end{subfigure}
+    \caption{Training and validation accuracy comparison.}
+    \label{fig:accuracy-curves}
+\end{figure} 
+\end{document}
