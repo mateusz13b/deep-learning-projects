@@ -1,1 +1,20 @@
-# terrain-classification
+# Deep Learning Projects
+
+Coursework repository for deep learning and neural network assignments.
+
+Each project is stored in its own branch to keep dependencies, datasets, scripts, and reports cleanly separated.
+
+## Branches
+
+| Branch | Project | Description |
+| --- | --- | --- |
+| `proj1` | HNS Project 1 | Vehicle image classification using ResNet50, ResNet50 + CBAM, ConvNeXt-Tiny, Swin-Tiny, and CoAtNet |
+| `zad1` | HNS Assignment 1 | Terrain classification from inertial sensor data using SVM, MLP, LSTM, and 1D CNN |
+
+## How To Use
+
+Clone the repository:
+
+```bash
+git clone https://github.com/mateusz13b/deep-learning-projects.git
+cd deep-learning-projects
