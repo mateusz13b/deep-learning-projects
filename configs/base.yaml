@@ -1,0 +1,38 @@
+project_name: vehicles_tl_comparison
+
+paths:
+  raw_data_dir: data/raw
+  splits_csv: data/processed/splits.csv
+  output_dir: outputs
+
+data:
+  image_size: 224
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+  split_seed: 42
+  num_workers: 4
+
+training:
+  epochs: 15
+  batch_size: 32
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  label_smoothing: 0.0
+  patience: 5
+  amp: true
+
+experiments:
+  seeds: [42, 43, 44]
+  models:
+    - resnet50
+    - resnet50_cbam
+    - convnext_tiny
+    - swin_tiny
+    - coatnet
+
+augmentation:
+  enabled: true
+  color_jitter: 0.2
+  random_erasing: 0.1
+
