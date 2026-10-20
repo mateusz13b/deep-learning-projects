@@ -1,0 +1,23 @@
+# Local datasets and archives
+data/yolo/train/
+data/yolo/valid/
+data/yolo/test/
+data/raw/
+*.zip
+
+# Model weights and training outputs
+*.pt
+weights/
+experiments/
+runs/
+results/
+
+# Local Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Assignment/source PDFs are kept local
+*.pdf

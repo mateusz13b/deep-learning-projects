@@ -1,0 +1,11 @@
+# Install a matching PyTorch/torchvision build for the available CUDA runtime first.
+torch>=2.2
+torchvision>=0.17
+ultralytics>=8.3
+torchmetrics>=1.4
+pycocotools>=2.0.7
+Pillow>=10.0
+PyYAML>=6.0
+pandas>=2.0
+matplotlib>=3.8
+tqdm>=4.66
