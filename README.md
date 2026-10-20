@@ -1,4 +1,19 @@
-# Zadanie 2: detekce defektů podložek
+# Deep Learning Projects
+
+Coursework repository for deep learning and neural network assignments.
+
+Each project is stored in its own branch to keep dependencies, datasets,
+scripts and reports separated.
+
+## Branches
+
+| Branch | Project | Description |
+| --- | --- | --- |
+| `proj1` | HNS Project 1 | Vehicle image classification |
+| `zad1` | HNS Assignment 1 | Terrain classification from inertial sensor data |
+| `defects-detection` | HNS Assignment 2 | Washer defect detection using YOLO11s and Faster R-CNN |
+
+## Zadanie 2: detekcia defektov podložiek
 
 Workflow uses the Roboflow YOLO dataset in `data/yolo`, YOLO11s as the main detector, and Faster R-CNN ResNet50-FPN v2 as the PyTorch comparison model.
 
