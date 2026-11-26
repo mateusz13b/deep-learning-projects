@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+data/processed/
+results/checkpoints/
+results/metrics/
+results/plots/
+results/predictions/
+results/runs/
+
+# Raw images are large and are kept locally.
+data/raw/*
+!data/raw/.gitkeep
+
+# Local portable release artifacts.
+proj2_portable_*.zip
+release_proj2_portable_*/
+
+# Keep the selected runnable CNN checkpoint in Git.
+!results/runs/
+results/runs/*
+!results/runs/cnn/
+results/runs/cnn/*
+!results/runs/cnn/fmld_mafa_pretrained/
+results/runs/cnn/fmld_mafa_pretrained/*
+!results/runs/cnn/fmld_mafa_pretrained/seed_88/
+results/runs/cnn/fmld_mafa_pretrained/seed_88/*
+!results/runs/cnn/fmld_mafa_pretrained/seed_88/checkpoint.pt
+
+results/debug_crops/
+

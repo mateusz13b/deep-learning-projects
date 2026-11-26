@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hns-mask-classification"
+version = "0.1.0"
+description = "Face mask correctness classification for HNS Project 2"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "Pillow>=10.0",
+    "torch>=2.3",
+    "torchvision>=0.18",
+    "tqdm>=4.66",
+    "opencv-python>=4.10,<5",
+    "onnxruntime>=1.18",
+]
+
+[project.scripts]
+mask-prepare = "masknet.scripts.prepare_data:main"
+mask-train = "masknet.scripts.train:main"
+mask-evaluate = "masknet.scripts.evaluate:main"
+mask-experiments = "masknet.scripts.run_experiments:main"
+mask-app = "masknet.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
