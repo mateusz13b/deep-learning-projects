@@ -8,8 +8,8 @@ Each project is stored in its own branch to keep dependencies, datasets, scripts
 
 | Branch | Project | Description |
 | --- | --- | --- |
-| `proj1` | HNS Project 1 | Vehicle image classification using ResNet50, ResNet50 + CBAM, ConvNeXt-Tiny, Swin-Tiny, and CoAtNet |
-| `zad1` | HNS Assignment 1 | Terrain classification from inertial sensor data using SVM, MLP, LSTM, and 1D CNN |
+| `vehicles` | HNS Project 1 | Vehicle image classification using ResNet50, ResNet50 + CBAM, ConvNeXt-Tiny, Swin-Tiny, and CoAtNet |
+| `terrain` | HNS Assignment 1 | Terrain classification from inertial sensor data using SVM, MLP, LSTM, and 1D CNN |
 | `defects-detection` | HNS Assignment 2 | Washer defect detection using YOLO11s and Faster R-CNN with PyTorch |
 | `medical-mask-recognition` | HNS Project 2 | Real-time medical mask recognition with CNN, ViT, Hybrid models, YuNet face detection, and Grad-CAM analysis |
 
