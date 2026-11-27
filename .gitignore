@@ -3,6 +3,8 @@ data/yolo/train/
 data/yolo/valid/
 data/yolo/test/
 data/raw/
+data/test/
+data/test_512/
 *.zip
 
 # Model weights and training outputs
