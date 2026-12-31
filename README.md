@@ -12,6 +12,7 @@ Each project is stored in its own branch to keep dependencies, datasets, scripts
 | `terrain` | HNS Assignment 1 | Terrain classification from inertial sensor data using SVM, MLP, LSTM, and 1D CNN |
 | `defects-detection` | HNS Assignment 2 | Washer defect detection using YOLO11s and Faster R-CNN with PyTorch |
 | `medical-mask-recognition` | HNS Project 2 | Real-time medical mask recognition with CNN, ViT, Hybrid models, YuNet face detection, and Grad-CAM analysis |
+| `speech-recognition-playground` | Engineering practice | Voice command recognition on Google Speech Commands using a 1D CNN, CNN + LSTM, and a spectrogram CNN |
 
 ## How To Use
 
