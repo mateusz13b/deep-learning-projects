@@ -1,5 +1,13 @@
 # Deep Learning Projects
 
+<p align="center">
+  <img alt="Python 3" src="https://img.shields.io/badge/Python-3-a6da95?style=for-the-badge&labelColor=363a4f&logoColor=white&logo=python">
+  <img alt="PyTorch: CNN and ViT" src="https://img.shields.io/badge/PyTorch-CNN_|_ViT-f5a97f?style=for-the-badge&labelColor=363a4f&logoColor=white&logo=pytorch">
+  <img alt="scikit-learn: SVM" src="https://img.shields.io/badge/scikit--learn-SVM-8aadf4?style=for-the-badge&labelColor=363a4f&logoColor=white&logo=scikitlearn">
+  <img alt="Ultralytics YOLO11" src="https://img.shields.io/badge/YOLO-11-b7bdf8?style=for-the-badge&labelColor=363a4f&logoColor=white&logo=ultralytics">
+  <img alt="ONNX Runtime" src="https://img.shields.io/badge/ONNX-Runtime-c6a0f6?style=for-the-badge&labelColor=363a4f&logoColor=white&logo=onnx">
+</p>
+
 Coursework repository for deep learning and neural network assignments.
 
 Each project is stored in its own branch to keep dependencies, datasets, scripts, and reports cleanly separated.
